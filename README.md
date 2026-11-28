@@ -20,6 +20,9 @@
 > - Merge Sort
 > - Radix Sort
 
+## Tamanho do vetor:
+> n = 100000 (pode ser ajustado na variável vector_size em src/main.cpp caso o tempo de execução fique muito curto ou muito longo no seu ambiente).
+
 ## Estrutura do projeto
 ```text
 trabalho_paa/
